@@ -1,0 +1,9 @@
+{
+  "name": "Nexus AI: Intelligence Architecture Hub",
+  "description": "A sophisticated AI intelligence dashboard for developers and architects. Features deep Gemini-powered analysis, tech stack planning, and real-time trend synthesis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
